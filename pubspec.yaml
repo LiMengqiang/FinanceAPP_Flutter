@@ -1,0 +1,19 @@
+name: finance_app_flutter
+description: Futures and options market app matching the Objective-C version.
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  shared_preferences: ^2.2.3
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/tab_market.png
+    - assets/images/tab_watchlist.png
+    - assets/images/tab_profile.png
